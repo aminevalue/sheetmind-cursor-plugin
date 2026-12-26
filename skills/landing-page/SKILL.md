@@ -12,6 +12,8 @@ description: Use when the customer wants a landing page or sales page from this 
 3. Call `get_upload_link`, then run the command in `import_a_page` with the real file paths: `page=@...` for the HTML, `css=@...` for a stylesheet, one `files=@...` for each picture. The page refers to each picture by its file name, so two pictures cannot share a name.
 4. To add pictures without a page, use the command in `add_pictures`.
 
+In Windows PowerShell type `curl.exe` instead of `curl` in either command: there `curl` can mean a different program that does not accept these options.
+
 ## Write a new page
 
 1. Collect the facts from `get_business_profile` and `get_products_and_services`, or from the customer.
