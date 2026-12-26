@@ -1,0 +1,14 @@
+{
+  "name": "sheetmind-ai",
+  "displayName": "SheetMind AI",
+  "version": "1.0.0",
+  "description": "Connect your SheetMind AI account to Cursor: use your business knowledge while you build, import landing pages from your project as drafts, and work with your leads and reports. Requires a SheetMind AI account.",
+  "author": { "name": "SheetMind AI LLC", "email": "contact@sheetmindai.com" },
+  "homepage": "https://sheetmindai.com/cursor/guide",
+  "repository": "https://github.com/aminevalue/sheetmind-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": ["sheetmind", "crm", "leads", "landing pages", "business knowledge", "whatsapp", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
