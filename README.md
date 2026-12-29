@@ -10,12 +10,12 @@ Connect your [SheetMind AI](https://sheetmindai.com) account to Cursor and work 
 
 ## Requirements
 
-A SheetMind AI account with an active plan.
+The plugin is free. To use it you need a SheetMind AI account with an **active paid SheetMind AI plan**, bought on [sheetmindai.com](https://sheetmindai.com), not through Cursor. Without one you cannot connect.
 
 ## Connect
 
 1. Install the plugin.
-2. In Cursor's MCP settings choose **Connect** next to `sheetmind-ai`.
+2. In Cursor, open **Customize** (or the MCP settings) and choose **Connect** next to `sheetmind-ai`.
 3. Sign in to SheetMind AI, check what may be read and changed, and press **Allow**. There are no keys to copy and nothing to configure.
 
 ## Try it
